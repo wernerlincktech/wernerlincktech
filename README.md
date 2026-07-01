@@ -1,8 +1,13 @@
 # Hi, I'm Werner 👋
 
-I build **database tooling** — read-only schema analysis, migration prep, and integration workflows.
+**Backend systems analyst & developer** — APIs, SQL, integrations, ERP workflows, and technical documentation.
 
-Focused on turning live database catalogs into **structured, recreate-ready metadata** that downstream tools can trust.
+I'm **stack-flexible**: with solid fundamentals and AI-assisted development, I can pick up whatever the problem needs — from Node.js and Python to new tools, databases, and integration patterns.
+
+Previously: corporate systems, defect analysis, production troubleshooting, and cross-team technical work. **Fluent English** (spoken and written).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-wernerlinck-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wernerlinck/)
+[![GitHub](https://img.shields.io/badge/GitHub-wernerlincktech-181717?style=flat&logo=github)](https://github.com/wernerlincktech)
 
 ## Featured project
 
@@ -19,17 +24,20 @@ git clone https://github.com/wernerlincktech/db-reader.git
 cd db-reader && npm install && npm run build
 ```
 
-## What I work with
+## What I do
 
-`TypeScript` · `Node.js` · `Firebird` · `SQL` · schema metadata · CLI tooling · i18n
+Back-end development · REST APIs · SQL & data modeling · system integrations · ERP & business rules · technical docs & diagrams · production support
+
+*Comfortable across languages and stacks — I learn and ship what each project requires.*
 
 ## Roadmap (personal OSS)
 
 | Direction | Notes |
 |-----------|--------|
 | **db-reader v0.5** | More Firebird versions (2.5, 3.0, 4.0) |
-| **db-reader v1** | Multi-engine support (MySQL, PostgreSQL, SQLite) |
-| **Migration & import tooling** | Schema recreation and data load pipelines built on top of reader output |
+| **db-reader v1** | Multi-engine schema readers (MySQL, PostgreSQL, SQLite) |
+| **Integration mappers** | Tools in the same spirit as db-reader — structured maps for **delivery** and **e-commerce** integrations (carriers, marketplaces, webhooks, catalog/sync flows) |
+| **Migration & import tooling** | Schema recreation and data-load pipelines built on reader output |
 
 ## GitHub
 
